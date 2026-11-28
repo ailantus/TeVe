@@ -207,7 +207,14 @@ def main() -> int:
             channels[-1]["headers"] = channel["headers"]
 
     group_order = {name: index for index, name in enumerate(config.get("groups", []))}
-    channels.sort(key=lambda item: (group_order.get(item["group"], 99), item["name"].casefold()))
+    priority_order = {channel_id: index for index, channel_id in enumerate(config.get("priority", []))}
+    channels.sort(
+        key=lambda item: (
+            group_order.get(item["group"], 99),
+            priority_order.get(item["id"], len(priority_order)),
+            item["name"].casefold(),
+        )
+    )
 
     data = {
         "name": config["name"],

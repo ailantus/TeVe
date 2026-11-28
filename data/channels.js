@@ -1,21 +1,21 @@
 window.TVLISTESI_DATA = {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-11-25T02:31:01+00:00",
+  "generated_at": "2026-11-28T18:57:01+00:00",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
   ],
-  "count": 40,
+  "count": 46,
   "channels": [
     {
-      "id": "360.tr",
-      "name": "360 TV",
+      "id": "TRT1.tr",
+      "name": "TRT 1",
       "group": "Ulusal",
-      "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+      "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
       "alternates": [],
-      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/360.tr.png",
-      "origin": "fallback"
+      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/TRT1.tr.png",
+      "origin": "canlı kaynak"
     },
     {
       "id": "ATV.tr",
@@ -31,6 +31,58 @@ window.TVLISTESI_DATA = {
       "headers": {
         "Referer": "https://www.atv.com.tr/"
       }
+    },
+    {
+      "id": "ShowTV.tr",
+      "name": "Show TV",
+      "group": "Ulusal",
+      "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/ShowTV.tr.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "StarTV.tr",
+      "name": "Star TV",
+      "group": "Ulusal",
+      "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5",
+      "alternates": [
+        "https://dogus-live.daioncdn.net/startv/startv.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/StarTV.tr.png",
+      "origin": "canlı kaynak"
+    },
+    {
+      "id": "NOW.tr",
+      "name": "NOW",
+      "group": "Ulusal",
+      "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
+      "alternates": [
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/NOWTV.tr.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "TV8.tr",
+      "name": "TV 8",
+      "group": "Ulusal",
+      "url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3",
+      "alternates": [
+        "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
+        "https://tv8-live.daioncdn.net/tv8/tv8.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/TV8.tr.png",
+      "origin": "canlı kaynak"
+    },
+    {
+      "id": "360.tr",
+      "name": "360 TV",
+      "group": "Ulusal",
+      "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/360.tr.png",
+      "origin": "fallback"
     },
     {
       "id": "BeyazTV.tr",
@@ -64,17 +116,6 @@ window.TVLISTESI_DATA = {
       "origin": "canlı kaynak"
     },
     {
-      "id": "NOW.tr",
-      "name": "NOW",
-      "group": "Ulusal",
-      "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
-      "alternates": [
-        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
-      ],
-      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/NOWTV.tr.png",
-      "origin": "pinned"
-    },
-    {
       "id": "NTV.tr",
       "name": "NTV",
       "group": "Ulusal",
@@ -83,26 +124,6 @@ window.TVLISTESI_DATA = {
         "https://dogus-live.daioncdn.net/ntv/ntv.m3u8"
       ],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/NTV.tr.png",
-      "origin": "canlı kaynak"
-    },
-    {
-      "id": "ShowTV.tr",
-      "name": "Show TV",
-      "group": "Ulusal",
-      "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558",
-      "alternates": [],
-      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/ShowTV.tr.png",
-      "origin": "pinned"
-    },
-    {
-      "id": "StarTV.tr",
-      "name": "Star TV",
-      "group": "Ulusal",
-      "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5",
-      "alternates": [
-        "https://dogus-live.daioncdn.net/startv/startv.m3u8"
-      ],
-      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/StarTV.tr.png",
       "origin": "canlı kaynak"
     },
     {
@@ -115,15 +136,6 @@ window.TVLISTESI_DATA = {
       "origin": "pinned"
     },
     {
-      "id": "TRT1.tr",
-      "name": "TRT 1",
-      "group": "Ulusal",
-      "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-      "alternates": [],
-      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/TRT1.tr.png",
-      "origin": "canlı kaynak"
-    },
-    {
       "id": "TRT2.tr",
       "name": "TRT 2",
       "group": "Ulusal",
@@ -131,18 +143,6 @@ window.TVLISTESI_DATA = {
       "alternates": [],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/TRT2.tr.png",
       "origin": "fallback"
-    },
-    {
-      "id": "TV8.tr",
-      "name": "TV 8",
-      "group": "Ulusal",
-      "url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3",
-      "alternates": [
-        "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
-        "https://tv8-live.daioncdn.net/tv8/tv8.m3u8"
-      ],
-      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/TV8.tr.png",
-      "origin": "canlı kaynak"
     },
     {
       "id": "24TV.tr",
@@ -187,6 +187,15 @@ window.TVLISTESI_DATA = {
       "origin": "canlı kaynak"
     },
     {
+      "id": "DenizPostasi.tr",
+      "name": "Deniz Postası",
+      "group": "Haber",
+      "url": "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8#all",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
       "id": "Ekoturk.tr",
       "name": "Ekotürk",
       "group": "Haber",
@@ -216,6 +225,15 @@ window.TVLISTESI_DATA = {
       "origin": "canlı kaynak"
     },
     {
+      "id": "SDMTV.tr",
+      "name": "SDM TV",
+      "group": "Haber",
+      "url": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
       "id": "SozcuTV.tr",
       "name": "Sözcü TV",
       "group": "Haber",
@@ -242,6 +260,15 @@ window.TVLISTESI_DATA = {
         "https://canli.tgrthaber.com/tgrt.m3u8",
         "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8"
       ],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
+      "id": "Tivi6.tr",
+      "name": "Tivi6",
+      "group": "Haber",
+      "url": "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8",
+      "alternates": [],
       "logo": "",
       "origin": "pinned"
     },
@@ -411,6 +438,35 @@ window.TVLISTESI_DATA = {
       ],
       "logo": "",
       "origin": "fallback"
+    },
+    {
+      "id": "Cine1.tr",
+      "name": "Cine1",
+      "group": "Sinema",
+      "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8",
+      "alternates": [
+        "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/Cine1.tr.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "SabanTV.tr",
+      "name": "SabaN TV",
+      "group": "Sinema",
+      "url": "https://canaktv.sabantv.net:3996/stream/play.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
+      "id": "BBCFirst.uk",
+      "name": "BBC First",
+      "group": "Yabancı",
+      "url": "http://88.212.7.14/live/bbc_first/index.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
     }
   ]
 };

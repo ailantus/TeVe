@@ -11,7 +11,17 @@
     "Haber",
     "Spor",
     "Çocuk",
-    "Kültür & Belgesel"
+    "Kültür & Belgesel",
+    "Sinema",
+    "Yabancı"
+  ],
+  "priority": [
+    "TRT1.tr",
+    "ATV.tr",
+    "ShowTV.tr",
+    "StarTV.tr",
+    "NOW.tr",
+    "TV8.tr"
   ],
   "logoBase": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/",
   "channels": [
@@ -40,6 +50,9 @@
     { "id": "TGRTHaber.tr", "name": "TGRT Haber", "group": "Haber", "pinned": "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8", "fallback": "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8" },
     { "id": "Ekoturk.tr", "name": "Ekotürk", "group": "Haber" },
     { "id": "TBMMTV.tr", "name": "TBMM TV", "group": "Haber" },
+    { "id": "DenizPostasi.tr", "name": "Deniz Postası", "group": "Haber", "pinned": "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8#all", "fallback": "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8#all" },
+    { "id": "SDMTV.tr", "name": "SDM TV", "group": "Haber", "pinned": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8", "fallback": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8" },
+    { "id": "Tivi6.tr", "name": "Tivi6", "group": "Haber", "pinned": "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8", "fallback": "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8" },
 
     { "id": "TRTSpor.tr", "name": "TRT Spor", "group": "Spor", "logo": "TRTSpor.tr.png", "pinned": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8", "fallback": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8" },
     { "id": "TRTSporYildiz.tr", "name": "TRT Spor Yıldız", "group": "Spor", "logo": "TRTSporYildiz.tr.png", "aliases": ["TRT Spor Yildiz"] },
@@ -58,6 +71,11 @@
     { "id": "TRTKurdi.tr", "name": "TRT Kurdî", "group": "Kültür & Belgesel", "aliases": ["TRT Kurdi"] },
     { "id": "TRTMuzik.tr", "name": "TRT Müzik", "group": "Kültür & Belgesel", "aliases": ["TRT Muzik"], "pinned": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8", "fallback": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8" },
     { "id": "TRTWorld.tr", "name": "TRT World", "group": "Kültür & Belgesel", "fallback": "https://tv-trtworld.medya.trt.com.tr/master.m3u8" },
-    { "id": "DiyanetTV.tr", "name": "Diyanet TV", "group": "Kültür & Belgesel" }
+    { "id": "DiyanetTV.tr", "name": "Diyanet TV", "group": "Kültür & Belgesel" },
+
+    { "id": "Cine1.tr", "name": "Cine1", "group": "Sinema", "logo": "Cine1.tr.png", "pinned": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8", "fallback": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8" },
+    { "id": "SabanTV.tr", "name": "SabaN TV", "group": "Sinema", "aliases": ["Şaban TV"], "pinned": "https://canaktv.sabantv.net:3996/stream/play.m3u8", "fallback": "https://canaktv.sabantv.net:3996/stream/play.m3u8" },
+
+    { "id": "BBCFirst.uk", "name": "BBC First", "group": "Yabancı", "aliases": ["BBC First Turkiye"], "pinned": "http://88.212.7.14/live/bbc_first/index.m3u8", "fallback": "http://88.212.15.29/live/bbc_first/index.m3u8" }
   ]
 }
