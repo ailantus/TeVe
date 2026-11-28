@@ -1,7 +1,7 @@
 {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-11-28T18:57:01+00:00",
+  "generated_at": "2026-11-28T18:58:41+00:00",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
@@ -187,15 +187,6 @@
       "origin": "canlı kaynak"
     },
     {
-      "id": "DenizPostasi.tr",
-      "name": "Deniz Postası",
-      "group": "Haber",
-      "url": "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8#all",
-      "alternates": [],
-      "logo": "",
-      "origin": "pinned"
-    },
-    {
       "id": "Ekoturk.tr",
       "name": "Ekotürk",
       "group": "Haber",
@@ -225,15 +216,6 @@
       "origin": "canlı kaynak"
     },
     {
-      "id": "SDMTV.tr",
-      "name": "SDM TV",
-      "group": "Haber",
-      "url": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8",
-      "alternates": [],
-      "logo": "",
-      "origin": "pinned"
-    },
-    {
       "id": "SozcuTV.tr",
       "name": "Sözcü TV",
       "group": "Haber",
@@ -260,15 +242,6 @@
         "https://canli.tgrthaber.com/tgrt.m3u8",
         "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8"
       ],
-      "logo": "",
-      "origin": "pinned"
-    },
-    {
-      "id": "Tivi6.tr",
-      "name": "Tivi6",
-      "group": "Haber",
-      "url": "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8",
-      "alternates": [],
       "logo": "",
       "origin": "pinned"
     },
@@ -440,9 +413,18 @@
       "origin": "fallback"
     },
     {
+      "id": "BBCFirst.uk",
+      "name": "BBC First",
+      "group": "Film",
+      "url": "http://88.212.7.14/live/bbc_first/index.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
       "id": "Cine1.tr",
       "name": "Cine1",
-      "group": "Sinema",
+      "group": "Film",
       "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8",
       "alternates": [
         "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8"
@@ -451,19 +433,37 @@
       "origin": "pinned"
     },
     {
+      "id": "DenizPostasi.tr",
+      "name": "Deniz Postası",
+      "group": "Film",
+      "url": "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8#all",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
       "id": "SabanTV.tr",
       "name": "SabaN TV",
-      "group": "Sinema",
+      "group": "Film",
       "url": "https://canaktv.sabantv.net:3996/stream/play.m3u8",
       "alternates": [],
       "logo": "",
       "origin": "pinned"
     },
     {
-      "id": "BBCFirst.uk",
-      "name": "BBC First",
-      "group": "Yabancı",
-      "url": "http://88.212.7.14/live/bbc_first/index.m3u8",
+      "id": "SDMTV.tr",
+      "name": "SDM TV",
+      "group": "Film",
+      "url": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
+      "id": "Tivi6.tr",
+      "name": "Tivi6",
+      "group": "Film",
+      "url": "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8",
       "alternates": [],
       "logo": "",
       "origin": "pinned"
