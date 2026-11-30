@@ -1,12 +1,12 @@
 window.TVLISTESI_DATA = {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-11-30T01:26:02+00:00",
+  "generated_at": "2026-11-30T15:58:48+00:00",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
   ],
-  "count": 46,
+  "count": 75,
   "channels": [
     {
       "id": "TRT1.tr",
@@ -87,6 +87,15 @@ window.TVLISTESI_DATA = {
       "origin": "fallback"
     },
     {
+      "id": "A2TV.tr",
+      "name": "A2 TV",
+      "group": "Ulusal",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/a2.png",
+      "origin": "pinned"
+    },
+    {
       "id": "BeyazTV.tr",
       "name": "Beyaz TV",
       "group": "Ulusal",
@@ -96,6 +105,33 @@ window.TVLISTESI_DATA = {
       ],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/BeyazTV.tr.png",
       "origin": "fallback"
+    },
+    {
+      "id": "DMAX.tr",
+      "name": "DMAX",
+      "group": "Ulusal",
+      "url": "https://dogus.daioncdn.net/dmax/dmax_720p.m3u8?token=djBLVDVJSVNjRjNmaGgxMUpCNjVaU1VwSk9IZ3ZuVUU1eENNTHYyTWVmTT0=&sid=798epwgsdsxe&app=5a02c599-d17e-4982-9b04-090934d51af7&ce=3",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/DMAX.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "EkolTV.tr",
+      "name": "Ekol TV",
+      "group": "Ulusal",
+      "url": "https://ekoltv-live.ercdn.net/ekoltv/ekoltv_1080p.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/Ekol_TV.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "FashionOne.tr",
+      "name": "Fashion One",
+      "group": "Ulusal",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2ee690051.smil/chunklist_b400000.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/ashionone-tv.png",
+      "origin": "pinned"
     },
     {
       "id": "Kanal7.tr",
@@ -118,6 +154,15 @@ window.TVLISTESI_DATA = {
       "origin": "canlı kaynak"
     },
     {
+      "id": "MaviKaradeniz.tr",
+      "name": "Mavi Karadeniz",
+      "group": "Ulusal",
+      "url": "https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/mavi-karadeniz-tr.png",
+      "origin": "pinned"
+    },
+    {
       "id": "NTV.tr",
       "name": "NTV",
       "group": "Ulusal",
@@ -138,6 +183,15 @@ window.TVLISTESI_DATA = {
       "origin": "pinned"
     },
     {
+      "id": "TLC.tr",
+      "name": "TLC",
+      "group": "Ulusal",
+      "url": "https://dogus.daioncdn.net/tlc/tlc_720p.m3u8?token=Sk5QZ1Y0VG1YMmJBa082all3VkdBcCtDUDI5T2VOT29MZitvUHhQbVRxZz0=&sid=7991xi7llbrw&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469&ce=3",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/TLC.png",
+      "origin": "pinned"
+    },
+    {
       "id": "TRT2.tr",
       "name": "TRT 2",
       "group": "Ulusal",
@@ -145,6 +199,24 @@ window.TVLISTESI_DATA = {
       "alternates": [],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/TRT2.tr.png",
       "origin": "fallback"
+    },
+    {
+      "id": "TRTGenc.tr",
+      "name": "TRT Genç",
+      "group": "Ulusal",
+      "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/trt-genc.0b68abf.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "TV85.tr",
+      "name": "TV8.5",
+      "group": "Ulusal",
+      "url": "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8?&sid=79928ef2mqp9&app=bf58ab52-4865-4c81-b223-26b41009801e&ce=3",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/tv85-tr.png",
+      "origin": "pinned"
     },
     {
       "id": "24TV.tr",
@@ -177,6 +249,15 @@ window.TVLISTESI_DATA = {
         "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
       ],
       "logo": "",
+      "origin": "pinned"
+    },
+    {
+      "id": "CNBCe.tr",
+      "name": "CNBC-e",
+      "group": "Haber",
+      "url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/cnbc.png",
       "origin": "pinned"
     },
     {
@@ -218,6 +299,15 @@ window.TVLISTESI_DATA = {
       "origin": "canlı kaynak"
     },
     {
+      "id": "KozaTV.tr",
+      "name": "Koza TV",
+      "group": "Haber",
+      "url": "http://45.88.139.156/yt1/koza.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/koza.png",
+      "origin": "pinned"
+    },
+    {
       "id": "SozcuTV.tr",
       "name": "Sözcü TV",
       "group": "Haber",
@@ -257,6 +347,15 @@ window.TVLISTESI_DATA = {
       "origin": "canlı kaynak"
     },
     {
+      "id": "TYTTurk.tr",
+      "name": "TYT Türk",
+      "group": "Haber",
+      "url": "https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/tyt-logo.png",
+      "origin": "pinned"
+    },
+    {
       "id": "ASpor.tr",
       "name": "A Spor",
       "group": "Spor",
@@ -273,6 +372,17 @@ window.TVLISTESI_DATA = {
       "alternates": [],
       "logo": "",
       "origin": "canlı kaynak"
+    },
+    {
+      "id": "TJKTV.tr",
+      "name": "TJK TV",
+      "group": "Spor",
+      "url": "https://tjktv-live.tjk.org/tjktv/tjktv_1080p.m3u8",
+      "alternates": [
+        "https://tjktv-live.tjk.org/tjktv.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/tjk-tv-tr.png",
+      "origin": "pinned"
     },
     {
       "id": "TRTSpor.tr",
@@ -444,6 +554,33 @@ window.TVLISTESI_DATA = {
       "origin": "pinned"
     },
     {
+      "id": "KemalSunalC1.tr",
+      "name": "Kemal Sunal C1",
+      "group": "Film",
+      "url": "https://v2.catcast.tv/content/50433/seg-25528538-v1-a1/index.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
+      "id": "KemalSunalC2.tr",
+      "name": "Kemal Sunal C2",
+      "group": "Film",
+      "url": "https://v2.catcast.tv/content/50432/seg-25549469-v1-a1/index.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
+      "id": "KemalSunalC3.tr",
+      "name": "Kemal Sunal C3",
+      "group": "Film",
+      "url": "https://v2.catcast.tv/content/50563/seg-25665470-v1-a1/index.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
       "id": "SabanTV.tr",
       "name": "SabaN TV",
       "group": "Film",
@@ -468,6 +605,144 @@ window.TVLISTESI_DATA = {
       "url": "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8",
       "alternates": [],
       "logo": "",
+      "origin": "pinned"
+    },
+    {
+      "id": "YesilcamC1.tr",
+      "name": "Yeşilçam C1",
+      "group": "Film",
+      "url": "https://v2.catcast.tv/content/50735/seg-25826729-v1-a1/index.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
+      "id": "YesilcamC3.tr",
+      "name": "Yeşilçam C3",
+      "group": "Film",
+      "url": "https://v2.catcast.tv/content/50471/seg-25565614-v1-a1/index.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
+      "id": "SenerSenC1.tr",
+      "name": "Şener Şen C1",
+      "group": "Film",
+      "url": "https://v2.catcast.tv/content/50564/seg-25665421-v1-a1/index.m3u8",
+      "alternates": [],
+      "logo": "",
+      "origin": "pinned"
+    },
+    {
+      "id": "DreamTurk.tr",
+      "name": "Dream Türk",
+      "group": "Müzik",
+      "url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/track_4_1250/playlist.m3u8?&live=true&app=com.dreamturk&st=m4J4nn4hb1Gz-SFnhF7u4w&e=1742491953",
+      "alternates": [
+        "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/dream-turk.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "NumberOne.tr",
+      "name": "Number One",
+      "group": "Müzik",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/nr1-tr.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "NumberOneAsk.tr",
+      "name": "Number One Aşk",
+      "group": "Müzik",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18f9c54e6.smil/chunklist_b400000.m3u8?md5=LqI3XxlgP62vHTEC2Lz7SQ&expires=1733178710",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/nr1-ask-hd-tr.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "NumberOneDamar.tr",
+      "name": "Number One Damar",
+      "group": "Müzik",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist_b400000.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/nr1-damar-hd-tr.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "PowerDance.tr",
+      "name": "Power Dance",
+      "group": "Müzik",
+      "url": "https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8",
+      "alternates": [
+        "https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/POWER_DANCEpng.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "PowerHits.tr",
+      "name": "Power Hits",
+      "group": "Müzik",
+      "url": "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlists.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/power-tv-tr.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "PowerLove.tr",
+      "name": "Power Love",
+      "group": "Müzik",
+      "url": "https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8",
+      "alternates": [
+        "https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/POWER_LOVE.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "PowerTurk.tr",
+      "name": "Powertürk",
+      "group": "Müzik",
+      "url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8",
+      "alternates": [],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/powerturk-tr.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "PowerTurkAkustik.tr",
+      "name": "Powertürk Akustik",
+      "group": "Müzik",
+      "url": "https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8",
+      "alternates": [
+        "https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/POWER_TURK_AKUSTİK.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "PowerTurkSlow.tr",
+      "name": "Powertürk Slow",
+      "group": "Müzik",
+      "url": "https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8",
+      "alternates": [
+        "https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/POWER_TURK_SLOW.png",
+      "origin": "pinned"
+    },
+    {
+      "id": "PowerTurkTaptaze.tr",
+      "name": "Powertürk Taptaze",
+      "group": "Müzik",
+      "url": "https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8",
+      "alternates": [
+        "https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8"
+      ],
+      "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/POWER_TURK_TAPTAZE.png",
       "origin": "pinned"
     }
   ]

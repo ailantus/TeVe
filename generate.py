@@ -194,13 +194,16 @@ def main() -> int:
         if origin in ("fallback", "pinned"):
             fallback_count += 1
         logo = channel.get("logo")
+        resolved_logo = ""
+        if logo:
+            resolved_logo = logo if logo.startswith(("http://", "https://")) else f"{config['logoBase']}{logo}"
         channels.append({
             "id": channel["id"],
             "name": channel["name"],
             "group": channel.get("group", "Ulusal"),
             "url": url,
             "alternates": alternates,
-            "logo": f"{config['logoBase']}{logo}" if logo else "",
+            "logo": resolved_logo,
             "origin": origin,
         })
         if channel.get("headers"):
