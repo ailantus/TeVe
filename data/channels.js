@@ -1,7 +1,7 @@
 window.TVLISTESI_DATA = {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-11-28T18:58:41+00:00",
+  "generated_at": "2026-11-30T01:26:02+00:00",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
@@ -37,7 +37,9 @@ window.TVLISTESI_DATA = {
       "name": "Show TV",
       "group": "Ulusal",
       "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558",
-      "alternates": [],
+      "alternates": [
+        "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8"
+      ],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/ShowTV.tr.png",
       "origin": "pinned"
     },
