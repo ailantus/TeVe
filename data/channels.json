@@ -1,7 +1,7 @@
 {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-11-30T15:58:48+00:00",
+  "generated_at": "2026-12-02T10:59:19+00:00",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
@@ -244,7 +244,7 @@
       "group": "Haber",
       "url": "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web",
       "alternates": [
-        "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8",
+        "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8",
         "http://193.123.61.120:3000/kanal/bloomberght",
         "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
       ],
@@ -494,9 +494,7 @@
       "name": "TRT Müzik",
       "group": "Kültür & Belgesel",
       "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
-      "alternates": [
-        "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8"
-      ],
+      "alternates": [],
       "logo": "",
       "origin": "pinned"
     },
