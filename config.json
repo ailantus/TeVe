@@ -519,8 +519,8 @@
       "name": "TJK TV",
       "group": "Spor",
       "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/tjk-tv-tr.png",
-      "pinned": "https://tjktv-live.tjk.org/tjktv/tjktv_1080p.m3u8",
-      "fallback": "https://tjktv-live.tjk.org/tjktv/tjktv_1080p.m3u8"
+      "pinned": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "fallback": "https://tjktv-live.tjk.org/tjktv.m3u8"
     },
     {
       "id": "TRTGenc.tr",

@@ -1,7 +1,7 @@
 window.TVLISTESI_DATA = {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-12-07T00:16:03+00:00",
+  "generated_at": "2026-12-09T11:39:29+00:00",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
@@ -380,10 +380,8 @@ window.TVLISTESI_DATA = {
       "id": "TJKTV.tr",
       "name": "TJK TV",
       "group": "Spor",
-      "url": "https://tjktv-live.tjk.org/tjktv/tjktv_1080p.m3u8",
-      "alternates": [
-        "https://tjktv-live.tjk.org/tjktv.m3u8"
-      ],
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "alternates": [],
       "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/tjk-tv-tr.png",
       "origin": "pinned"
     },
