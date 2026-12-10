@@ -1,7 +1,7 @@
 {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-12-09T11:39:29+00:00",
+  "generated_at": "2026-12-10T03:17:32+00:00",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
@@ -99,12 +99,13 @@
       "id": "BeyazTV.tr",
       "name": "Beyaz TV",
       "group": "Ulusal",
-      "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8",
+      "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8",
       "alternates": [
+        "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8",
         "https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8"
       ],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/BeyazTV.tr.png",
-      "origin": "fallback"
+      "origin": "canlı kaynak"
     },
     {
       "id": "DMAX.tr",
