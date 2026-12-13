@@ -1,7 +1,7 @@
 window.TVLISTESI_DATA = {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-12-10T03:17:32+00:00",
+  "generated_at": "2026-12-13T02:58:15+00:00",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
@@ -60,7 +60,8 @@ window.TVLISTESI_DATA = {
       "group": "Ulusal",
       "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
       "alternates": [
-        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
+        "https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8"
       ],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/NOWTV.tr.png",
       "origin": "pinned"
@@ -81,10 +82,12 @@ window.TVLISTESI_DATA = {
       "id": "360.tr",
       "name": "360 TV",
       "group": "Ulusal",
-      "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
-      "alternates": [],
+      "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
+      "alternates": [
+        "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8"
+      ],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/360.tr.png",
-      "origin": "fallback"
+      "origin": "canlı kaynak"
     },
     {
       "id": "A2TV.tr",
@@ -225,7 +228,7 @@ window.TVLISTESI_DATA = {
       "id": "24TV.tr",
       "name": "24 TV",
       "group": "Haber",
-      "url": "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
+      "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
       "alternates": [
         "https://tv.ensonhaber.com/tv24/tv24.m3u8",
         "https://tv.ensonhaber.com/tv24/tv24.m3u8"
@@ -585,7 +588,9 @@ window.TVLISTESI_DATA = {
       "name": "SabaN TV",
       "group": "Film",
       "url": "https://canaktv.sabantv.net:3996/stream/play.m3u8",
-      "alternates": [],
+      "alternates": [
+        "https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8"
+      ],
       "logo": "",
       "origin": "pinned"
     },
