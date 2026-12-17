@@ -1,7 +1,7 @@
 window.TVLISTESI_DATA = {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-12-16T21:12:34+00:00",
+  "generated_at": "2026-12-17T02:27:51+00:00",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
@@ -142,9 +142,7 @@ window.TVLISTESI_DATA = {
       "name": "Kanal 7",
       "group": "Ulusal",
       "url": "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8",
-      "alternates": [
-        "https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8"
-      ],
+      "alternates": [],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/Kanal7.tr.png",
       "origin": "pinned"
     },
@@ -249,7 +247,6 @@ window.TVLISTESI_DATA = {
       "group": "Haber",
       "url": "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web",
       "alternates": [
-        "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8",
         "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
       ],
       "logo": "",
@@ -390,9 +387,7 @@ window.TVLISTESI_DATA = {
       "name": "TRT Spor",
       "group": "Spor",
       "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
-      "alternates": [
-        "https://corestream.siteyaptim.live/trt-spor/index.m3u8"
-      ],
+      "alternates": [],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/TRTSpor.tr.png",
       "origin": "pinned"
     },
