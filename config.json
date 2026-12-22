@@ -191,8 +191,8 @@
       "id": "TGRTHaber.tr",
       "name": "TGRT Haber",
       "group": "Haber",
-      "pinned": "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8",
-      "fallback": "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8"
+      "pinned": "https://canli.tgrthaber.com/tgrt.m3u8",
+      "fallback": "https://canli.tgrthaber.com/tgrt.m3u8"
     },
     {
       "id": "Ekoturk.tr",

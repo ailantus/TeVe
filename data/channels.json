@@ -1,7 +1,7 @@
 {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-12-17T02:27:51+00:00",
+  "generated_at": "2026-12-22T06:51:08+00:00",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/tr.m3u",
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
@@ -330,10 +330,8 @@
       "id": "TGRTHaber.tr",
       "name": "TGRT Haber",
       "group": "Haber",
-      "url": "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8",
-      "alternates": [
-        "https://canli.tgrthaber.com/tgrt.m3u8"
-      ],
+      "url": "https://canli.tgrthaber.com/tgrt.m3u8",
+      "alternates": [],
       "logo": "",
       "origin": "pinned"
     },
