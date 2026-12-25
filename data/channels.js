@@ -1,10 +1,9 @@
 window.TVLISTESI_DATA = {
   "name": "Türk Ulusal Kanallar",
   "description": "Türkiye genelinde yayın yapan ulusal kanalların otomatik güncellenen listesi",
-  "generated_at": "2026-12-24T18:55:12+00:00",
+  "generated_at": "2026-12-25T06:03:20+00:00",
   "sources": [
-    "https://iptv-org.github.io/iptv/countries/tr.m3u",
-    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u"
+    "https://iptv-org.github.io/iptv/countries/tr.m3u"
   ],
   "count": 75,
   "channels": [
@@ -59,8 +58,7 @@ window.TVLISTESI_DATA = {
       "group": "Ulusal",
       "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
       "alternates": [
-        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
-        "https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8"
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
       ],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/NOWTV.tr.png",
       "origin": "pinned"
@@ -225,7 +223,6 @@ window.TVLISTESI_DATA = {
       "group": "Haber",
       "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
       "alternates": [
-        "https://tv.ensonhaber.com/tv24/tv24.m3u8",
         "https://tv.ensonhaber.com/tv24/tv24.m3u8"
       ],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/24TV.tr.png",
@@ -245,9 +242,7 @@ window.TVLISTESI_DATA = {
       "name": "Bloomberg HT",
       "group": "Haber",
       "url": "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web",
-      "alternates": [
-        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
-      ],
+      "alternates": [],
       "logo": "",
       "origin": "pinned"
     },
@@ -402,9 +397,7 @@ window.TVLISTESI_DATA = {
       "name": "Minika GO",
       "group": "Çocuk",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
-      "alternates": [
-        "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8"
-      ],
+      "alternates": [],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/MinikaGo.tr.png",
       "origin": "canlı kaynak"
     },
@@ -413,9 +406,7 @@ window.TVLISTESI_DATA = {
       "name": "Minika Çocuk",
       "group": "Çocuk",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
-      "alternates": [
-        "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8"
-      ],
+      "alternates": [],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/MinikaCocuk.tr.png",
       "origin": "canlı kaynak"
     },
@@ -496,9 +487,7 @@ window.TVLISTESI_DATA = {
       "name": "TRT Türk",
       "group": "Kültür & Belgesel",
       "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
-      "alternates": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8"
-      ],
+      "alternates": [],
       "logo": "https://raw.githubusercontent.com/ghokun/tv/main/bin/logo/TRTTurk.tr.png",
       "origin": "canlı kaynak"
     },
@@ -507,11 +496,7 @@ window.TVLISTESI_DATA = {
       "name": "TRT World",
       "group": "Kültür & Belgesel",
       "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
-      "alternates": [
-        "https://fta.ektv.in/live/416/master.m3u8",
-        "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/266/master.m3u8"
-      ],
+      "alternates": [],
       "logo": "",
       "origin": "fallback"
     },
